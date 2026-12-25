@@ -1,0 +1,4 @@
+== 1. Ethereum mainnet arbiter escrow ==
+{"error":{"code":"bad_request","message":"chain must be robinhood (default), base, arc, elysium or solana.","fix":{"action":"fix_request","next":"Correct the field the message names and send the request again. Valid chains: GET /api/v1 (supportedChains[].key); fields per block: GET /api/v1/templates?chain=<key>.","endpoint":{"method":"GET","path":"/api/v1"},"retryable":false},"retryable":false,"retryAfterMs":null}}
+== 2. BTC payAsset on Base DvP ==
+{"error":{"code":"bad_request","message":"On Base the buyer pays in USDC: payAsset \"usdc\" (ETH is not supported for delivery vs payment on Base).","fix":{"action":"fix_request","next":"Correct the field the message names and send the request again. Valid chains: GET /api/v1 (supportedChains[].key); fields per block: GET /api/v1/templates?chain=<key>.","endpoint":{"method":"GET","path":"/api/v1"},"retryable":false},"retryable":false,"retryAfterMs":null}}
